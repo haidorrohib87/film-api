@@ -1,7 +1,7 @@
 const { Pool } = require('pg');
 require('dotenv').config();
 
-constpool = newPool({
+constpool = new Pool({
     connectionString: process.env.DATABASE_URL,
     //Beberapalayanancloud(termasukNeon)memerlukanSSL
     ssl: {
